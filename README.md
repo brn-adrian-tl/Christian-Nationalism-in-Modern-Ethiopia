@@ -2,4 +2,4 @@
 
 [Read the full paper here (PDF)](https://brn-adrian-tl.github.io/Christian-Nationalism-in-Modern-Ethiopia/WorkingPaperChristianNationalismInModernEthiopia(2026).pdf)
 
-Note that this working paper was not done on behalf of the University of Bayreuth (UBT), but represents an independent output, no use of university property has been made and no copyrights have been infringed. Mentioned is academic affiliation at that time only (2026).
+Note that this working paper was not done on behalf of the University of Bayreuth (UBT), it represents an independent project. No use of university property has been made and no copyrights have been infringed. Mentioned is academic affiliation at that time only (2026).
